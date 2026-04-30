@@ -274,3 +274,33 @@ function App() {
 }
 
 export default App
+
+                }
+                            />
+                            <Route path="positions" element={<PositionList />} /> {/* Public route */}
+                        </Route>
+                        <Route path="unauthorized" element={<Unauthorized />} /> {/* Display unauthorized message */}
+                        <Route path="api-inventory/item/accept" element={<AcceptItem />} />{' '}
+                        {/* Display accept item message */}
+                    </Routes>
+                </Router>
+            </ThemeProvider>
+        </UserProvider>
+    )
+}
+
+                }
+                            />
+                            <Route path="positions" element={<PositionList />} /> {/* Public route */}
+                        </Route>
+                        <Route path="unauthorized" element={<Unauthorized />} /> {/* Display unauthorized message */}
+                        <Route path="api-inventory/item/accept" element={<AcceptItem />} />{' '}
+                        {/* Display accept item message */}
+                    </Routes>
+                </Router>
+            </ThemeProvider>
+        </UserProvider>
+    )
+}
+
+
